@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "양자대결 ‘역대 최대’ ESS 수주전…출혈 경쟁 줄고, 삼성SDI 웃었다",
-      "url": "https://n.news.naver.com/mnews/article/025/0003568471"
+      "title": "배 타고 온 직구 상품, 3분 만에 통관…CJ대한통운, 해상특송 '승부수'[르포]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006416977"
     },
     {
-      "title": "우리금융, 카드·증권 등 7개 자회사 CEO 1년 유임…4개사 신규 선임",
-      "url": "https://n.news.naver.com/mnews/article/003/0014349820"
+      "title": "항만 도시 부산, 통합 LCC 날개 달고 첨단 항공 거점으로 비상",
+      "url": "https://n.news.naver.com/mnews/article/658/0000162481"
     },
     {
-      "title": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
-      "url": "https://n.news.naver.com/mnews/article/001/0016468409"
+      "title": "\"부담금 감당 못해 쫓겨날 판\"…분당 재건축 주민 200명 재초환 폐지 촉구(종합)",
+      "url": "https://n.news.naver.com/mnews/article/003/0014350756"
     },
     {
-      "title": "롤러코스터 장세에 시장점검 나선 정부 \"공매도 특이동향 없어\"",
-      "url": "https://n.news.naver.com/mnews/article/469/0000968143"
+      "title": "BBQ, '청년미래콘서트'에 치킨 세트 기프티콘 120매 후원",
+      "url": "https://n.news.naver.com/mnews/article/421/0009315764"
     },
     {
-      "title": "하이닉스로 100억 번 95년생…폭락 전 털어낸 '기막힌 타이밍' [머니팁]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005358964"
+      "title": "직원 400명 밤 10시 긴급 소집…논란 또 불거진 대기업 회장",
+      "url": "https://n.news.naver.com/mnews/article/016/0002729800"
     },
     {
-      "title": "JBL이 '정상'에 오르기까지…2억5800만원 스피커에 담긴 7년",
-      "url": "https://n.news.naver.com/mnews/article/138/0002250207"
+      "title": "서울 집값·대출 규제에 경기로 눈 돌린다…'탈서울' 매수 4년 만에 최대",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849160"
     },
     {
-      "title": "홍지선 장관 \"부전∼마산 복선전철, 내년 4월 부분개통 차질 없게\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005610913"
+      "title": "1년간 세 배 넘게 커진 메모리 시장…올해 1조 달러 육박하나",
+      "url": "https://n.news.naver.com/mnews/article/057/0001980314"
     },
     {
-      "title": "iM금융 회장 최종 후보군 3명 선정…현 황병우 회장·외부 후보 2명",
-      "url": "https://n.news.naver.com/mnews/article/079/0004214744"
+      "title": "엔비디아 리스크에 코스피 변동성 고조…'증안펀드' 투심 개선 기대",
+      "url": "https://n.news.naver.com/mnews/article/421/0009315585"
     },
     {
-      "title": "“배당금은 70만원, 수익률은 -30%”…삼전 개미들 웃픈 현실",
-      "url": "https://n.news.naver.com/mnews/article/018/0006416613"
+      "title": "쿠팡 알럭스, 신규 앰배서더에 '올데이 프로젝트'",
+      "url": "https://n.news.naver.com/mnews/article/001/0016469237"
     },
     {
-      "title": "연기금투자풀 25년 만에 '50배'…위탁운용 1.9조→98조 원",
-      "url": "https://n.news.naver.com/mnews/article/448/0000653850"
+      "title": "중국차 잡겠다고 세금 깎아준다는데…국산차 속 타는 이유",
+      "url": "https://n.news.naver.com/mnews/article/215/0001274255"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1343.53,
-      "change": 0.56,
-      "change_pct": 0.04
+      "value": 1333.9,
+      "change": -9.63,
+      "change_pct": -0.72
     }
   },
   "gold": {
-    "price_usd": 3668.5,
-    "price_krw": 4928739,
-    "change": 132.7,
-    "change_pct": 3.75
+    "price_usd": 3639.6,
+    "price_krw": 4854862,
+    "change": 103.8,
+    "change_pct": 2.94
   },
-  "updated": "2026-11-28 12:05",
+  "updated": "2026-11-29 10:52",
   "error": null
 }
