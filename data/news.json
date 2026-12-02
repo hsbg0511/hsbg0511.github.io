@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "무단 용도변경 등 법 위반 건축물 1년6개월간 양성화 기회",
-      "url": "https://n.news.naver.com/mnews/article/001/0016473792"
+      "title": "李정부, 기존 아파트 매입해 ‘임대주택’ 공급…매입가가 관건",
+      "url": "https://n.news.naver.com/mnews/article/020/0003766927"
     },
     {
-      "title": "유진기업, 마포 통합사옥으로 이전…건자재 계열사 한곳에 모인다",
-      "url": "https://n.news.naver.com/mnews/article/016/0002730851"
+      "title": "차기 하나은행장에 강성묵 부회장…\"은행·증권 두루 경험한 적임자\"(종합)",
+      "url": "https://n.news.naver.com/mnews/article/277/0005851094"
     },
     {
-      "title": "한달만에 465조 증발했습니다…좋은 일이 아예 없다는 비트코인",
-      "url": "https://n.news.naver.com/mnews/article/009/0005771492"
+      "title": "퇴직연금 운용 우수사업자에 교보생명·하나은행·NH투자증권 선정",
+      "url": "https://n.news.naver.com/mnews/article/119/0003161970"
     },
     {
-      "title": "\"콰르릉\" 불꽃 튄 1600도 쇳물…원전·로봇 특수강 만드는 세아베스틸 군산공장[르포]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014355857"
+      "title": "정광천 이노비즈협회장 “피지컬 AI 시대 선도…기술혁신 이끌 것”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002731546"
     },
     {
-      "title": "IPARK현대산업개발 대표, 취임 첫 행보로 순천 현장 방문",
-      "url": "https://n.news.naver.com/mnews/article/009/0005771447"
+      "title": "안방 점유율 50% 무너진 국산 전기차…핵심부품까지 세액공제",
+      "url": "https://n.news.naver.com/mnews/article/018/0006418665"
     },
     {
-      "title": "수협은행장 인선 또 시험대…금융위 1급 인사도 '안갯속'",
-      "url": "https://n.news.naver.com/mnews/article/119/0003161205"
+      "title": "\"대구를 사랑한다\"던 워런 버핏 별세…각별했던 인연 재조명",
+      "url": "https://n.news.naver.com/mnews/article/001/0016475929"
     },
     {
-      "title": "11월 수출 1216억弗 '사상 최대'… 반도체가 절반 넘었다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612634"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012305572"
     },
     {
-      "title": "금융위, AI 공급망에 매년 10조원 이상 지원…'민관합동 AX 추진단' 가동",
-      "url": "https://n.news.naver.com/mnews/article/277/0005850385"
+      "title": "포스코 노사, 단체교섭 조인식 개최…\"철강위기 극복 힘 모은다\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419175"
     },
     {
-      "title": "\"3.6조 날렸는데 1조?\" 부글부글…정유사들 결국 터졌다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005360466"
+      "title": "전남농협인상에 송영철 조합장·김영국 상무·조동현 차장 3명 선정",
+      "url": "https://n.news.naver.com/mnews/article/022/0004179998"
     },
     {
-      "title": "NH투자증권 해킹에 고객·임직원 5천여 명 정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/052/0002440598"
+      "title": "대한항공, 주한미국상공회의소 '2026 비즈니스 얼라이언스 어워즈' 수상",
+      "url": "https://n.news.naver.com/mnews/article/079/0004216022"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 731.72,
-      "change": -4.83,
-      "change_pct": -0.66
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45
+      "value": 24625.53,
+      "change": -174.52,
+      "change_pct": -0.7
     },
     "usdkrw": {
-      "value": 1325.6,
-      "change": -5.87,
-      "change_pct": -0.44
+      "value": 1325.7,
+      "change": 1.72,
+      "change_pct": 0.13
     }
   },
   "gold": {
-    "price_usd": 3684.3,
-    "price_krw": 4883908,
-    "change": 18.5,
-    "change_pct": 0.5
+    "price_usd": 3669.3,
+    "price_krw": 4864391,
+    "change": 41.6,
+    "change_pct": 1.15
   },
-  "updated": "2026-12-01 18:43",
+  "updated": "2026-12-03 01:34",
   "error": null
 }
