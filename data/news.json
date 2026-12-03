@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "李정부, 기존 아파트 매입해 ‘임대주택’ 공급…매입가가 관건",
-      "url": "https://n.news.naver.com/mnews/article/020/0003766927"
+      "title": "최태원 장녀 최윤정 ‘그룹 사령탑’ 수펙스 입성…1년만에 부문장 승진도",
+      "url": "https://n.news.naver.com/mnews/article/009/0005772819"
     },
     {
-      "title": "차기 하나은행장에 강성묵 부회장…\"은행·증권 두루 경험한 적임자\"(종합)",
-      "url": "https://n.news.naver.com/mnews/article/277/0005851094"
+      "title": "우리은행, 천주교 '세계청년대회' 은행권 파트너 됐다",
+      "url": "https://n.news.naver.com/mnews/article/277/0005851739"
     },
     {
-      "title": "퇴직연금 운용 우수사업자에 교보생명·하나은행·NH투자증권 선정",
-      "url": "https://n.news.naver.com/mnews/article/119/0003161970"
+      "title": "실손 자기부담 10%p 오르면 연간 의료비 3만9천원 감소",
+      "url": "https://n.news.naver.com/mnews/article/028/0002835256"
     },
     {
-      "title": "정광천 이노비즈협회장 “피지컬 AI 시대 선도…기술혁신 이끌 것”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002731546"
+      "title": "신한은행장이 증권사 대표로…정상혁·이선훈 각자대표 체제",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419885"
     },
     {
-      "title": "안방 점유율 50% 무너진 국산 전기차…핵심부품까지 세액공제",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418665"
+      "title": "로봇 12대가 차체·배터리 결합…프레스·도장 95% 이상 자동화",
+      "url": "https://n.news.naver.com/mnews/article/011/0004689185"
     },
     {
-      "title": "\"대구를 사랑한다\"던 워런 버핏 별세…각별했던 인연 재조명",
-      "url": "https://n.news.naver.com/mnews/article/001/0016475929"
+      "title": "반도체 호황 속 다음 판 짜는 최태원…美·전력에 힘 실었다(종합)",
+      "url": "https://n.news.naver.com/mnews/article/119/0003162556"
+    },
+    {
+      "title": "올해 가구당 평균 순자산 5억…상위 10%에 자산 47% 집중",
+      "url": "https://n.news.naver.com/mnews/article/020/0003767175"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012305572"
+      "url": "https://n.news.naver.com/mnews/article/422/0000932814"
     },
     {
-      "title": "포스코 노사, 단체교섭 조인식 개최…\"철강위기 극복 힘 모은다\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419175"
+      "title": "‘대통령 직보’ 자본시장 전환위 공식 출범…행동주의 펀드도 합류",
+      "url": "https://n.news.naver.com/mnews/article/011/0004689031"
     },
     {
-      "title": "전남농협인상에 송영철 조합장·김영국 상무·조동현 차장 3명 선정",
-      "url": "https://n.news.naver.com/mnews/article/022/0004179998"
-    },
-    {
-      "title": "대한항공, 주한미국상공회의소 '2026 비즈니스 얼라이언스 어워즈' 수상",
-      "url": "https://n.news.naver.com/mnews/article/079/0004216022"
+      "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361775"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5348.86,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 732.2,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24625.53,
-      "change": -174.52,
-      "change_pct": -0.7
+      "value": 24741.95,
+      "change": 52.94,
+      "change_pct": 0.21
     },
     "usdkrw": {
-      "value": 1325.7,
-      "change": 1.72,
-      "change_pct": 0.13
+      "value": 1318.8,
+      "change": -8.68,
+      "change_pct": -0.65
     }
   },
   "gold": {
-    "price_usd": 3669.3,
-    "price_krw": 4864391,
-    "change": 41.6,
-    "change_pct": 1.15
+    "price_usd": 3774.1,
+    "price_krw": 4977283,
+    "change": 94.6,
+    "change_pct": 2.57
   },
-  "updated": "2026-12-03 01:34",
+  "updated": "2026-12-04 05:51",
   "error": null
 }
