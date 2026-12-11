@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "코웨이, 해킹으로 7만8000명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/586/0000144058"
+      "title": "지난해 늘어난 일자리 여성·고령층 쏠림 심화…20대는 3년째 줄어",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836465"
     },
     {
-      "title": "7년 멈춘 日 LNG선 건조…정부 나선다고 부활 가능할까",
-      "url": "https://n.news.naver.com/mnews/article/015/0005363840"
+      "title": "美 민주당서도 호평 나왔다…고려아연 제련소에 \"인상적\"",
+      "url": "https://n.news.naver.com/mnews/article/015/0005364391"
     },
     {
-      "title": "이번에는 롯데ON…700만 회원정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/022/0004182158"
-    },
-    {
-      "title": "재계, 서비스산업 육성에 한목소리…\"15년째 미뤄진 기본법 제정해야\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014375749"
-    },
-    {
-      "title": "비트코인, 양자컴퓨터 암호 해독 우려 완화에 5만달러 회복",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210640"
-    },
-    {
-      "title": "LG엔솔 글로벌 공장 15곳 모두 재가동…셧다운 87시간만(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016490102"
-    },
-    {
-      "title": "HUG, 김미선 첫 여성 상임이사 선임",
-      "url": "https://n.news.naver.com/mnews/article/277/0005854839"
-    },
-    {
-      "title": "KB라이프, 시니어 컨설턴트 2기 수료…전문인력 누적 85명 배출",
-      "url": "https://n.news.naver.com/mnews/article/119/0003165077"
+      "title": "코스피 장 초반 4%대 급락에 매도 사이드카 발동",
+      "url": "https://n.news.naver.com/mnews/article/005/0001890649"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/001/0016490518"
+      "url": "https://n.news.naver.com/mnews/article/056/0012310975"
     },
     {
-      "title": "바짝 쫓는 中, 턱밑까지 왔다...삼성과 매출 격차 단 0.3%p",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275767"
+      "title": "하나금융, 인천경제계와 지역경제 활성화 간담회…상생협력 선언",
+      "url": "https://n.news.naver.com/mnews/article/001/0016493188"
+    },
+    {
+      "title": "AI 해킹부터 AI 안경까지…산업부·핵심기업, 신종 기술유출 공동 대응",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496112"
+    },
+    {
+      "title": "韓증권시장서 외인 열 달째 순유출…채권도 '팔자' 전환",
+      "url": "https://n.news.naver.com/mnews/article/079/0004219354"
+    },
+    {
+      "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836483"
+    },
+    {
+      "title": "\"주차장 근무·반성문 강요\"…DL이앤씨 노조, 갑질 제보 공개",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083386"
+    },
+    {
+      "title": "둘째 낳으면 비수도권 특공 한번 더…정부 내놓은 결혼 페널티 해소대책",
+      "url": "https://n.news.naver.com/mnews/article/025/0003571932"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "usdkrw": {
-      "value": 1320.68,
-      "change": 3.42,
-      "change_pct": 0.26
+      "value": 1324.57,
+      "change": 7.47,
+      "change_pct": 0.57
     }
   },
   "gold": {
-    "price_usd": 3793.0,
-    "price_krw": 5009339,
-    "change": -8.8,
-    "change_pct": -0.23
+    "price_usd": 3748.6,
+    "price_krw": 4965283,
+    "change": 2.8,
+    "change_pct": 0.07
   },
-  "updated": "2026-12-10 18:12",
+  "updated": "2026-12-11 19:46",
   "error": null
 }
