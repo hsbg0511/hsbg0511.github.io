@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "500대 기업 3곳 중 2곳 '내년 투자 못 정했다'…수립 비중 역대 최저",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496299"
+      "title": "“환율 공식 완전히 깨졌다”…뛰는 달러 위에 날아가는 원화 언제까지",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777033"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935788"
+      "title": "월급 60만원이면 국민연금 9만원이라구요?… 끊이지 않는 괴담 뒤엔 '청년 불신'",
+      "url": "https://n.news.naver.com/mnews/article/469/0000971185"
     },
     {
-      "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777248"
+      "title": "고려아연-영풍, 미국 이그니오 인수 두고 적정성 공방",
+      "url": "https://n.news.naver.com/mnews/article/001/0016497736"
     },
     {
-      "title": "농협금융 차기 회장 후보 3명 압축…금감원 인사 포함에 ‘이해충돌’ 우려",
-      "url": "https://n.news.naver.com/mnews/article/119/0003165832"
+      "title": "삼성, 하이닉스와 HBM 점유율 격차 1년 만에 ‘한 자릿수’로 추격",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836644"
     },
     {
-      "title": "삼성전자, CES 2027서 최대용량 '비스포크 AI 키친핏 냉장고' 공개",
-      "url": "https://n.news.naver.com/mnews/article/079/0004219651"
+      "title": "비트코인은 주춤…월가는 토큰화 속도[코인뉴스]",
+      "url": "https://n.news.naver.com/mnews/article/119/0003165979"
     },
     {
-      "title": "국산 승용차 판매 급감에 꺾인 소비 회복세…3분기 실질 소매판매 역성장",
-      "url": "https://n.news.naver.com/mnews/article/014/0005618237"
+      "title": "DL이앤씨 노조, '갑질 논란' 회장 직접 사과 요구",
+      "url": "https://n.news.naver.com/mnews/article/001/0016497874"
     },
     {
-      "title": "강원 인제·충북 괴산…농식품부, 농촌공간정비사업 대상 14곳 선정",
-      "url": "https://n.news.naver.com/mnews/article/029/0003064185"
+      "title": "'분담금 6년 뒤에 내세요'…대우건설, 목동에 첫 써밋 깃발",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549224"
     },
     {
-      "title": "현대차·기아 올해 인도서 사상 첫 90만대 판매 돌파",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424491"
+      "title": "LIG D&A, 차세대 군용 무전기 후속양산…2천524억원 계약 체결",
+      "url": "https://n.news.naver.com/mnews/article/001/0016496951"
     },
     {
-      "title": "국토장관 \"서울 주택시장 안정 판단 이르다\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002446011"
+      "title": "우리금융, 생산적·포용금융 37.8조 공급…연간 목표 149% 달성",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424880"
     },
     {
-      "title": "기업형 임대주택 속도 못내는 까닭",
-      "url": "https://n.news.naver.com/mnews/article/015/0005365104"
+      "title": "우리은행, 연말까지 신용대출·마통 한도 1000만원으로 축소",
+      "url": "https://n.news.naver.com/mnews/article/003/0014382636"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1326.42,
+      "change": 0.51,
+      "change_pct": 0.04
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3711.0,
+    "price_krw": 4922344,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 17:59",
+  "updated": "2026-12-14 18:22",
   "error": null
 }
