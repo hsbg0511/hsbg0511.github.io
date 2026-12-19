@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549935"
+      "title": "'유즈드'로 맞붙는 무신사·크림…중고 패션 시장 선점 경쟁",
+      "url": "https://n.news.naver.com/mnews/article/003/0014391427"
     },
     {
-      "title": "비트코인 올해 '반토막'…디지털 금 아닌 탄광 속 카나리아",
-      "url": "https://n.news.naver.com/mnews/article/055/0001411183"
+      "title": "與 한은 지방 이전 반발에 “한은 보고서대로라면 한은부터 옮겨야”",
+      "url": "https://n.news.naver.com/mnews/article/081/0003710324"
     },
     {
-      "title": "테슬라 쫓는 현대차그룹 '아트리아 AI'…광주 도심서 레벨4 승부수",
-      "url": "https://n.news.naver.com/mnews/article/008/0005456877"
+      "title": "이억원 \"내년 민생경제 개선·초격차 성장에 금융정책 역량 집중\"",
+      "url": "https://n.news.naver.com/mnews/article/031/0001085395"
     },
     {
-      "title": "엔비디아, 해외 클라우드 '수익공유' 조건 제시…시간당 5달러",
-      "url": "https://n.news.naver.com/mnews/article/001/0016506765"
+      "title": "비트코인 4만5000달러 회복… 이더리움은 8%대 급등",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212483"
     },
     {
-      "title": "지난해 육아휴직자 28만명…아빠 휴직 56% '껑충'",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857795"
+      "title": "“투자 규모 5.8조→10조”…현대차그룹, 새만금 AI 데이터센터 투자 확대",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779679"
     },
     {
-      "title": "외국인, 한달에 20조원 던졌다...3개월 연속 '팔자' 행렬",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276653"
+      "title": "대우건설, 3.2조원 LNG 공사 따냈다…엑슨모빌과 본계약",
+      "url": "https://n.news.naver.com/mnews/article/016/0002738928"
     },
     {
-      "title": "현대차그룹, 부사장·전무 33% 늘려 '내실'…AX·보안엔 삼성SDS 출신 투톱 수혈",
-      "url": "https://n.news.naver.com/mnews/article/030/0003498110"
+      "title": "美에선 PB 상품 팔고 日엔 대관람차… 휴게소, 관광 코스 됐다",
+      "url": "https://n.news.naver.com/mnews/article/020/0003770960"
     },
     {
-      "title": "“선 넘었다” 민주당, ‘지방이전’ 반발 한국은행에 경고",
-      "url": "https://n.news.naver.com/mnews/article/005/0001891960"
+      "title": "테일러메이드, 결국 美로…F&F, 인수 대신 1조 회수",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779815"
     },
     {
-      "title": "안심신탁-주택연금 엮은 집주인, 월 463만원 수입?",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053608"
+      "title": "李·트럼프 회담 앞두고… 삼성, 美에 181조원 푼다",
+      "url": "https://n.news.naver.com/mnews/article/081/0003710006"
     },
     {
-      "title": "아시아나 고별 비행 보며 \"푸바오 환송회냐\"…통합 대한항공, 시작부터 '삐걱'",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621160"
+      "title": "삼성전자, 1년 만에 글로벌 D램 1위 탈환 전망…中 CXMT는 점유율 9%로 3위 마이크론 맹추격",
+      "url": "https://n.news.naver.com/mnews/article/003/0014393205"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5153.66,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 743.46,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1336.01,
-      "change": -17.19,
-      "change_pct": -1.27
+      "value": 1338.8,
+      "change": -14.4,
+      "change_pct": -1.06
     }
   },
   "gold": {
-    "price_usd": 3711.2,
-    "price_krw": 4958200,
-    "change": 72.4,
-    "change_pct": 1.99
+    "price_usd": 3675.1,
+    "price_krw": 4920224,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 09:13",
+  "updated": "2026-12-19 09:06",
   "error": null
 }
