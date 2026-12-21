@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "재건축 공식 '더 많이' 대신 '더 고급'…공급 위축 우려[재초환 부과 초읽기③]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014394333"
+      "title": "거대한 달항아리의 환대…제네시스 GV90 네오룬[시승기]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016510405"
     },
     {
-      "title": "한은 이전 반발에 ...李대통령, \"국가 백년지대계 위해 불가피, 협조해야\"",
-      "url": "https://n.news.naver.com/mnews/article/660/0000123947"
+      "title": "산업부·코트라, 내년 수출바우처 역대 최대 949억원 지원",
+      "url": "https://n.news.naver.com/mnews/article/001/0016509643"
     },
     {
-      "title": "\"버티면 오를 줄 알았는데 제일 많이 잃었다\"…비트코인에 물린 돈만 538조원 넘어",
-      "url": "https://n.news.naver.com/mnews/article/277/0005858613"
+      "title": "BIS, 한은 세종 이전설 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+      "url": "https://n.news.naver.com/mnews/article/422/0000938044"
     },
     {
-      "title": "이자장사 넘어 성장금융으로…금융지주, 체질개선 시험대[2026결산/금융]",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252702"
-    },
-    {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/448/0000658486"
-    },
-    {
-      "title": "국제 유가 주간 기준 5% 상승 마감",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393544"
-    },
-    {
-      "title": "우리금융 포용금융최고책임자 선임…합병 이후 ‘통합세대’ 임원 탄생",
-      "url": "https://n.news.naver.com/mnews/article/016/0002739269"
-    },
-    {
-      "title": "몸값만 '3조8000억원' 골프 투자 잭팟…1조원대 '돈방석' 앉는 패션기업",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276766"
+      "title": "지난해 공간정보산업 매출 11조 4550억원…전년 대비 1.5% 증가",
+      "url": "https://n.news.naver.com/mnews/article/421/0009355408"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/448/0000658373"
+      "url": "https://n.news.naver.com/mnews/article/214/0001543376"
     },
     {
-      "title": "“지금이 삼전닉스 팔 수 있는 가장 비싼 가격…회복까지 30년” 전문가 경고 [내가샀다]",
-      "url": "https://n.news.naver.com/mnews/article/081/0003710471"
+      "title": "내년 1분기 전기요금 동결…12.9원 인상 압박에도 3%이내 물가 사수 우선",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739582"
+    },
+    {
+      "title": "양양공항 국제선 정기편 3년 7개월만에 재개",
+      "url": "https://n.news.naver.com/mnews/article/011/0004694845"
+    },
+    {
+      "title": "\"통폐합 협조하면 480만 원\"…정부, 공공기관 직원에 특별수당",
+      "url": "https://n.news.naver.com/mnews/article/057/0001983510"
+    },
+    {
+      "title": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457812"
+    },
+    {
+      "title": "서울 장위·신림에 7천 세대 규모 주거단지 조성…을지로엔 49층 복합공간",
+      "url": "https://n.news.naver.com/mnews/article/056/0012316788"
     }
   ],
   "stocks": {
     "kospi": {
       "value": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
       "value": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1347.0,
-      "change": 8.2,
-      "change_pct": 0.61
+      "value": 1342.78,
+      "change": 3.98,
+      "change_pct": 0.3
     }
   },
   "gold": {
-    "price_usd": 3677.9,
-    "price_krw": 4954131,
-    "change": -56.7,
-    "change_pct": -1.52
+    "price_usd": 3689.3,
+    "price_krw": 4953918,
+    "change": 11.4,
+    "change_pct": 0.31
   },
-  "updated": "2026-12-20 08:44",
+  "updated": "2026-12-21 09:13",
   "error": null
 }
