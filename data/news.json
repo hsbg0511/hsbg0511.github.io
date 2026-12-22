@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "거대한 달항아리의 환대…제네시스 GV90 네오룬[시승기]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016510405"
+      "title": "LG, 연말 이웃사랑성금 120억원 기탁…누적 2600억 넘어",
+      "url": "https://n.news.naver.com/mnews/article/119/0003169098"
     },
     {
-      "title": "산업부·코트라, 내년 수출바우처 역대 최대 949억원 지원",
-      "url": "https://n.news.naver.com/mnews/article/001/0016509643"
+      "title": "지방 이전에 서민금융 출연 요구까지…한은 노조 \"총파업 불사\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005458064"
     },
     {
-      "title": "BIS, 한은 세종 이전설 논란에 \"중앙은행 독립성이 통화정책 보호\"",
-      "url": "https://n.news.naver.com/mnews/article/422/0000938044"
+      "title": "내년 성장률 3.9% 전망…\"수출·투자 성장 견인, 소비 회복 기대보다 느려\" [2027 경제정책]",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550737"
     },
     {
-      "title": "지난해 공간정보산업 매출 11조 4550억원…전년 대비 1.5% 증가",
-      "url": "https://n.news.naver.com/mnews/article/421/0009355408"
+      "title": "김정관 \"미 관세 15% 유지 조마조마…알래스카 LNG 협의 중\"",
+      "url": "https://n.news.naver.com/mnews/article/422/0000938710"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001543376"
+      "title": "올리브영·무신사 앱 같이 쓰는 361만명… ‘뷰티 환승’ 쟁탈전",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213241"
     },
     {
-      "title": "내년 1분기 전기요금 동결…12.9원 인상 압박에도 3%이내 물가 사수 우선",
-      "url": "https://n.news.naver.com/mnews/article/016/0002739582"
+      "title": "산후조리원 요금 공개 강화…체형·피부 관리비도 따로 표시",
+      "url": "https://n.news.naver.com/mnews/article/421/0009358555"
     },
     {
-      "title": "양양공항 국제선 정기편 3년 7개월만에 재개",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694845"
+      "title": "에이피알, CES서 미용 의료기기 첫선…해외 진출 시동",
+      "url": "https://n.news.naver.com/mnews/article/008/0005458669"
     },
     {
-      "title": "\"통폐합 협조하면 480만 원\"…정부, 공공기관 직원에 특별수당",
-      "url": "https://n.news.naver.com/mnews/article/057/0001983510"
+      "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
+      "url": "https://n.news.naver.com/mnews/article/028/0002837965"
     },
     {
-      "title": "연말 반등 모색하는 코스피…한국 수출·미국 물가 촉각",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457812"
+      "title": "3개월 이상 공실 LH임대 소득·자산 안 따진다…임대주택 공급도 확대",
+      "url": "https://n.news.naver.com/mnews/article/421/0009358664"
     },
     {
-      "title": "서울 장위·신림에 7천 세대 규모 주거단지 조성…을지로엔 49층 복합공간",
-      "url": "https://n.news.naver.com/mnews/article/056/0012316788"
+      "title": "농축산용 미생물 기업 누적 수출 2천만달러 돌파",
+      "url": "https://n.news.naver.com/mnews/article/001/0016513596"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5150.48,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5205.47,
+      "change": -84.87,
+      "change_pct": -1.6
     },
     "kosdaq": {
-      "value": 746.92,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 749.38,
+      "change": -9.81,
+      "change_pct": -1.29
     },
     "nasdaq": {
-      "value": 24888.18,
-      "change": 468.0,
-      "change_pct": 1.92
+      "value": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52
     },
     "usdkrw": {
-      "value": 1342.78,
-      "change": 3.98,
-      "change_pct": 0.3
+      "value": 1337.75,
+      "change": -4.65,
+      "change_pct": -0.35
     }
   },
   "gold": {
-    "price_usd": 3689.3,
-    "price_krw": 4953918,
-    "change": 11.4,
-    "change_pct": 0.31
+    "price_usd": 3633.4,
+    "price_krw": 4860580,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-21 09:13",
+  "updated": "2026-12-22 11:33",
   "error": null
 }
