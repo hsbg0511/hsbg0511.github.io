@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "LG, 연말 이웃사랑성금 120억원 기탁…누적 2600억 넘어",
-      "url": "https://n.news.naver.com/mnews/article/119/0003169098"
+      "title": "현대차그룹, '희망 2027 나눔 캠페인'에 250억원 기탁",
+      "url": "https://n.news.naver.com/mnews/article/079/0004223105"
     },
     {
-      "title": "지방 이전에 서민금융 출연 요구까지…한은 노조 \"총파업 불사\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458064"
+      "title": "공공임대도 중산층 시대…자녀 있으면 최장 20년 산다 [2027경제정책]",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550735"
     },
     {
-      "title": "내년 성장률 3.9% 전망…\"수출·투자 성장 견인, 소비 회복 기대보다 느려\" [2027 경제정책]",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550737"
+      "title": "서울역~금천구청역 등 철도 12곳 지하화·데크화 통합개발",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740230"
     },
     {
-      "title": "김정관 \"미 관세 15% 유지 조마조마…알래스카 LNG 협의 중\"",
-      "url": "https://n.news.naver.com/mnews/article/422/0000938710"
+      "title": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213426"
     },
     {
-      "title": "올리브영·무신사 앱 같이 쓰는 361만명… ‘뷰티 환승’ 쟁탈전",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213241"
+      "title": "삼성디스플레이, 역대 가장 밝은 QD-OLED 공개⋯83형까지 확대",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086429"
     },
     {
-      "title": "산후조리원 요금 공개 강화…체형·피부 관리비도 따로 표시",
-      "url": "https://n.news.naver.com/mnews/article/421/0009358555"
+      "title": "전북도, 민선9기 일자리정책 대전환…산업 성장·기업 투자, 도민 일자리로 잇는다",
+      "url": "https://n.news.naver.com/mnews/article/629/0000564320"
     },
     {
-      "title": "에이피알, CES서 미용 의료기기 첫선…해외 진출 시동",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458669"
+      "title": "미·중 다시 고래 싸움 … 韓반도체 새우 신세",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781465"
     },
     {
-      "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
-      "url": "https://n.news.naver.com/mnews/article/028/0002837965"
+      "title": "KB국민은행, 청년새희망홀씨Ⅱ 출시…성실 상환 시 최대 2%p 금리 인하",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740680"
     },
     {
-      "title": "3개월 이상 공실 LH임대 소득·자산 안 따진다…임대주택 공급도 확대",
-      "url": "https://n.news.naver.com/mnews/article/421/0009358664"
+      "title": "내년 4월 산업 전기료 차등…남부권 최대 17.4원 내린다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005368686"
     },
     {
-      "title": "농축산용 미생물 기업 누적 수출 2천만달러 돌파",
-      "url": "https://n.news.naver.com/mnews/article/001/0016513596"
+      "title": "한은 노조 \"졸속 이전 중단해야...이름 걸고 투쟁\"",
+      "url": "https://n.news.naver.com/mnews/article/052/0002450737"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5205.47,
-      "change": -84.87,
-      "change_pct": -1.6
+      "value": 5296.91,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 749.38,
-      "change": -9.81,
-      "change_pct": -1.29
+      "value": 745.66,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52
+      "value": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08
     },
     "usdkrw": {
-      "value": 1337.75,
-      "change": -4.65,
-      "change_pct": -0.35
+      "value": 1335.18,
+      "change": 3.67,
+      "change_pct": 0.28
     }
   },
   "gold": {
-    "price_usd": 3633.4,
-    "price_krw": 4860580,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3621.4,
+    "price_krw": 4835220,
+    "change": -14.5,
+    "change_pct": -0.4
   },
-  "updated": "2026-12-22 11:33",
+  "updated": "2026-12-23 10:03",
   "error": null
 }
