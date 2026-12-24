@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "현대차그룹, '희망 2027 나눔 캠페인'에 250억원 기탁",
-      "url": "https://n.news.naver.com/mnews/article/079/0004223105"
+      "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016518197"
     },
     {
-      "title": "공공임대도 중산층 시대…자녀 있으면 최장 20년 산다 [2027경제정책]",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550735"
+      "title": "농협금융 회장 내정된 이세훈…취업심사부터 실적 방어는 ‘과제’",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741280"
     },
     {
-      "title": "서울역~금천구청역 등 철도 12곳 지하화·데크화 통합개발",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740230"
+      "title": "모셔널 로보택시 만난 아틀라스…현대차그룹, 티저 영상 공개",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695792"
     },
     {
-      "title": "美 반도체 수출 통제법 통과에…희비 엇갈린 뉴욕 증시",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213426"
+      "title": "의료용 대마 규제 풀린다…경북 헴프특구 사업화 탄력",
+      "url": "https://n.news.naver.com/mnews/article/025/0003574758"
     },
     {
-      "title": "삼성디스플레이, 역대 가장 밝은 QD-OLED 공개⋯83형까지 확대",
-      "url": "https://n.news.naver.com/mnews/article/031/0001086429"
+      "title": "알테오젠, 아일리아HD 바이오시밀러 신규 제형 국제특허 출원",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741222"
     },
     {
-      "title": "전북도, 민선9기 일자리정책 대전환…산업 성장·기업 투자, 도민 일자리로 잇는다",
-      "url": "https://n.news.naver.com/mnews/article/629/0000564320"
+      "title": "삭발에 청와대 행진까지…한은 노조 1000명 “중앙은행 독립 수호” 총력전 [밀착취재]",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185443"
     },
     {
-      "title": "미·중 다시 고래 싸움 … 韓반도체 새우 신세",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781465"
+      "title": "“내년 원가 부담 줄고 수익성 개선”…키움증권, 롯데칠성 목표가 16만원 유지",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782126"
     },
     {
-      "title": "KB국민은행, 청년새희망홀씨Ⅱ 출시…성실 상환 시 최대 2%p 금리 인하",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740680"
+      "title": "대구시, 정부·기업과 로봇산업 육성 협약…산업 생태계 조성 박차",
+      "url": "https://n.news.naver.com/mnews/article/079/0004223426"
     },
     {
-      "title": "내년 4월 산업 전기료 차등…남부권 최대 17.4원 내린다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005368686"
+      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016516109"
     },
     {
-      "title": "한은 노조 \"졸속 이전 중단해야...이름 걸고 투쟁\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002450737"
+      "title": "신한투자증권, 2027년 정기 임원 인사…임혁·이재성 부사장 승진",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253243"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5296.91,
+      "value": 5254.29,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 745.66,
+      "value": 742.62,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24745.98,
-      "change": -271.3,
-      "change_pct": -1.08
+      "value": 25028.96,
+      "change": 282.98,
+      "change_pct": 1.14
     },
     "usdkrw": {
-      "value": 1335.18,
-      "change": 3.67,
-      "change_pct": 0.28
+      "value": 1336.48,
+      "change": 0.15,
+      "change_pct": 0.01
     }
   },
   "gold": {
-    "price_usd": 3621.4,
-    "price_krw": 4835220,
-    "change": -14.5,
-    "change_pct": -0.4
+    "price_usd": 3623.8,
+    "price_krw": 4843136,
+    "change": 16.5,
+    "change_pct": 0.46
   },
-  "updated": "2026-12-23 10:03",
+  "updated": "2026-12-24 10:10",
   "error": null
 }
