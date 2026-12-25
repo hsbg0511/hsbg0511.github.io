@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016518197"
+      "title": "서울 집값 4주째 뚝뚝… 영등포·양천도 꺾였다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624478"
     },
     {
-      "title": "농협금융 회장 내정된 이세훈…취업심사부터 실적 방어는 ‘과제’",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741280"
+      "title": "\"30억 벌 기회\" 14억 현금부자 웃는다?...디에이치 반포124, 새해 첫 청약",
+      "url": "https://n.news.naver.com/mnews/article/008/0005460192"
     },
     {
-      "title": "모셔널 로보택시 만난 아틀라스…현대차그룹, 티저 영상 공개",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695792"
+      "title": "강태영 농협은행장 1년 연임…최대 실적·디지털 성과 반영",
+      "url": "https://n.news.naver.com/mnews/article/021/0002842306"
     },
     {
-      "title": "의료용 대마 규제 풀린다…경북 헴프특구 사업화 탄력",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574758"
+      "title": "한은 세종 이전 공식화 당일…與, 한국은행법 개정안 발의",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696158"
     },
     {
-      "title": "알테오젠, 아일리아HD 바이오시밀러 신규 제형 국제특허 출원",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741222"
+      "title": "WM·IB 재편·Tech그룹 신설…KB증권, 조직개편 및 임원 인사 단행",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066202"
     },
     {
-      "title": "삭발에 청와대 행진까지…한은 노조 1000명 “중앙은행 독립 수호” 총력전 [밀착취재]",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185443"
+      "title": "국민연금, 주식·채권 투자 허용범위 조정‥환헤지 1년 연장",
+      "url": "https://n.news.naver.com/mnews/article/214/0001544345"
     },
     {
-      "title": "“내년 원가 부담 줄고 수익성 개선”…키움증권, 롯데칠성 목표가 16만원 유지",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782126"
+      "title": "주민번호·휴대전화번호까지…은행연합회 해킹에 5만9000명 정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/025/0003574957"
     },
     {
-      "title": "대구시, 정부·기업과 로봇산업 육성 협약…산업 생태계 조성 박차",
-      "url": "https://n.news.naver.com/mnews/article/079/0004223426"
+      "title": "고금리·불경기에…개인사업자 대출 연체율 첫 1% 돌파",
+      "url": "https://n.news.naver.com/mnews/article/001/0016518915"
     },
     {
-      "title": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016516109"
+      "title": "'심야 소집' 25일 만에 나온 회장님 사과…\"이사회 결정 수용\"",
+      "url": "https://n.news.naver.com/mnews/article/057/0001984130"
     },
     {
-      "title": "신한투자증권, 2027년 정기 임원 인사…임혁·이재성 부사장 승진",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253243"
+      "title": "KB금융, AI플랫폼·디지털자산 조직 신설…7개 사업부문 중심 재편",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369525"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5254.29,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 742.62,
+      "value": 740.53,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14
+      "value": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.48,
-      "change": 0.15,
-      "change_pct": 0.01
+      "value": 1332.99,
+      "change": -3.26,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3623.8,
-    "price_krw": 4843136,
-    "change": 16.5,
-    "change_pct": 0.46
+    "price_usd": 3646.7,
+    "price_krw": 4861014,
+    "change": 28.1,
+    "change_pct": 0.78
   },
-  "updated": "2026-12-24 10:10",
+  "updated": "2026-12-25 10:05",
   "error": null
 }
