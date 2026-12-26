@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "서울 집값 4주째 뚝뚝… 영등포·양천도 꺾였다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624478"
+      "title": "‘20억 로또’ 디에이치 반포124, 내달 5일 1순위 청약",
+      "url": "https://n.news.naver.com/mnews/article/020/0003772578"
     },
     {
-      "title": "\"30억 벌 기회\" 14억 현금부자 웃는다?...디에이치 반포124, 새해 첫 청약",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460192"
+      "title": "한은 세종 이전의 키워드 ‘긴밀한 협의’, 빛 좋은 개살구 안 되려면 [현장에서]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741607"
     },
     {
-      "title": "강태영 농협은행장 1년 연임…최대 실적·디지털 성과 반영",
-      "url": "https://n.news.naver.com/mnews/article/021/0002842306"
+      "title": "사이버패키지보험 45% 급증…개인정보 의무보험은 뒷걸음",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185936"
     },
     {
-      "title": "한은 세종 이전 공식화 당일…與, 한국은행법 개정안 발의",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696158"
+      "title": "관세청 세관신고 웹도 'AI 해킹'에 뚫렸다...86만명 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/008/0005460271"
     },
     {
-      "title": "WM·IB 재편·Tech그룹 신설…KB증권, 조직개편 및 임원 인사 단행",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066202"
+      "title": "강남 4구 올해 상승분 다 날렸는데…동탄은 왜 24%나 올랐나",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185774"
     },
     {
-      "title": "국민연금, 주식·채권 투자 허용범위 조정‥환헤지 1년 연장",
-      "url": "https://n.news.naver.com/mnews/article/214/0001544345"
+      "title": "\"3일 뒤면 늦는다\"…서학개미, 미국 주식 세금 110만원 아끼려면",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277526"
     },
     {
-      "title": "주민번호·휴대전화번호까지…은행연합회 해킹에 5만9000명 정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574957"
+      "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369840"
     },
     {
-      "title": "고금리·불경기에…개인사업자 대출 연체율 첫 1% 돌파",
-      "url": "https://n.news.naver.com/mnews/article/001/0016518915"
+      "title": "5년간 49.7만가구 지어야 하는데…LH 쪼개다 주택공급 차질 빚을라",
+      "url": "https://n.news.naver.com/mnews/article/119/0003170732"
     },
     {
-      "title": "'심야 소집' 25일 만에 나온 회장님 사과…\"이사회 결정 수용\"",
-      "url": "https://n.news.naver.com/mnews/article/057/0001984130"
+      "title": "엔비디아·샌디스크의 통 큰 베팅…美 자사주 매입 신기록 전망",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624606"
     },
     {
-      "title": "KB금융, AI플랫폼·디지털자산 조직 신설…7개 사업부문 중심 재편",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369525"
+      "title": "국민연금, 늘렸던 국내 주식 비중 한도 다시 축소",
+      "url": "https://n.news.naver.com/mnews/article/020/0003772438"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44
     },
     "kosdaq": {
-      "value": 740.53,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 737.23,
+      "change": -3.3,
+      "change_pct": -0.45
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.99,
-      "change": -3.26,
-      "change_pct": -0.24
+      "value": 1336.25,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4861014,
+    "price_krw": 4872902,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-25 10:05",
+  "updated": "2026-12-26 09:56",
   "error": null
 }
