@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "‘20억 로또’ 디에이치 반포124, 내달 5일 1순위 청약",
-      "url": "https://n.news.naver.com/mnews/article/020/0003772578"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000940012"
     },
     {
-      "title": "한은 세종 이전의 키워드 ‘긴밀한 협의’, 빛 좋은 개살구 안 되려면 [현장에서]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741607"
+      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520737"
     },
     {
-      "title": "사이버패키지보험 45% 급증…개인정보 의무보험은 뒷걸음",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185936"
+      "title": "② 서학개미 올해 300억달러 순매수…투자 성적은?[2026 증시 결산]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016521279"
     },
     {
-      "title": "관세청 세관신고 웹도 'AI 해킹'에 뚫렸다...86만명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460271"
+      "title": "\"미국 왕복 항공권 최대 60만원 싸진다\"…대한항공 무슨 일",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431000"
     },
     {
-      "title": "강남 4구 올해 상승분 다 날렸는데…동탄은 왜 24%나 올랐나",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185774"
+      "title": "D램 이어 HBM도 역전…내년 메모리 시장 ‘삼성 천하’ [biz-플러스]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696656"
     },
     {
-      "title": "\"3일 뒤면 늦는다\"…서학개미, 미국 주식 세금 110만원 아끼려면",
-      "url": "https://n.news.naver.com/mnews/article/215/0001277526"
+      "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782862"
     },
     {
-      "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369840"
+      "title": "‘한방’ 노린 레버리지 개미 꼴찌…올해 수익률 1위 개미는",
+      "url": "https://n.news.naver.com/mnews/article/025/0003575275"
     },
     {
-      "title": "5년간 49.7만가구 지어야 하는데…LH 쪼개다 주택공급 차질 빚을라",
-      "url": "https://n.news.naver.com/mnews/article/119/0003170732"
+      "title": "호떡·핫도그 줄줄이 올랐다…겨울 간식 가격 인상 행렬",
+      "url": "https://n.news.naver.com/mnews/article/422/0000939878"
     },
     {
-      "title": "엔비디아·샌디스크의 통 큰 베팅…美 자사주 매입 신기록 전망",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624606"
+      "title": "롯데百, 2027년 설 선물세트 사전예약 돌입…최대 50% 할인",
+      "url": "https://n.news.naver.com/mnews/article/421/0009365860"
     },
     {
-      "title": "국민연금, 늘렸던 국내 주식 비중 한도 다시 축소",
-      "url": "https://n.news.naver.com/mnews/article/020/0003772438"
+      "title": "아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경]",
+      "url": "https://n.news.naver.com/mnews/article/421/0009365315"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4872902,
+    "price_krw": 4860248,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-26 09:56",
+  "updated": "2026-12-27 09:22",
   "error": null
 }
