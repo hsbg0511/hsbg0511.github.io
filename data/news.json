@@ -1,56 +1,56 @@
 {
   "news": [
     {
+      "title": "신통찮은 연말랠리…\"상승동력 없다\" [이정훈의 코인 위클리뷰]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431164"
+    },
+    {
+      "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413344"
+    },
+    {
+      "title": "현대차그룹, 美 IIHS 안전 평가 3년 연속 최다 수상",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861325"
+    },
+    {
+      "title": "귀환 허니버터칩…청양트러플맛 한 달 새 200만봉 판매",
+      "url": "https://n.news.naver.com/mnews/article/119/0003171061"
+    },
+    {
+      "title": "주민번호에 월급 내역까지 털렸다…투썸플레이스 임직원 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/008/0005460567"
+    },
+    {
+      "title": "GS25, 내년 '밀크티·웰니스 음료' 키운다",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861298"
+    },
+    {
+      "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
+      "url": "https://n.news.naver.com/mnews/article/028/0002838658"
+    },
+    {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000940012"
+      "url": "https://n.news.naver.com/mnews/article/052/0002452397"
     },
     {
-      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
-      "url": "https://n.news.naver.com/mnews/article/001/0016520737"
+      "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413401"
     },
     {
-      "title": "② 서학개미 올해 300억달러 순매수…투자 성적은?[2026 증시 결산]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016521279"
-    },
-    {
-      "title": "\"미국 왕복 항공권 최대 60만원 싸진다\"…대한항공 무슨 일",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431000"
-    },
-    {
-      "title": "D램 이어 HBM도 역전…내년 메모리 시장 ‘삼성 천하’ [biz-플러스]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696656"
-    },
-    {
-      "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782862"
-    },
-    {
-      "title": "‘한방’ 노린 레버리지 개미 꼴찌…올해 수익률 1위 개미는",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575275"
-    },
-    {
-      "title": "호떡·핫도그 줄줄이 올랐다…겨울 간식 가격 인상 행렬",
-      "url": "https://n.news.naver.com/mnews/article/422/0000939878"
-    },
-    {
-      "title": "롯데百, 2027년 설 선물세트 사전예약 돌입…최대 50% 할인",
-      "url": "https://n.news.naver.com/mnews/article/421/0009365860"
-    },
-    {
-      "title": "아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경]",
-      "url": "https://n.news.naver.com/mnews/article/421/0009365315"
+      "title": "가맹점 늘리는 슈퍼, 신선식품 키우는 편의점…근거리 유통 전쟁",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431259"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5246.43,
-      "change": 22.99,
-      "change_pct": 0.44
+      "value": 5191.51,
+      "change": -54.92,
+      "change_pct": -1.05
     },
     "kosdaq": {
-      "value": 737.23,
-      "change": -3.3,
-      "change_pct": -0.45
+      "value": 735.8,
+      "change": -1.43,
+      "change_pct": -0.19
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.78,
-      "change": -3.47,
-      "change_pct": -0.26
+      "value": 1335.32,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
-    "price_usd": 3646.7,
-    "price_krw": 4860248,
-    "change": 28.1,
-    "change_pct": 0.78
+    "price_usd": 3633.7,
+    "price_krw": 4852152,
+    "change": -13.0,
+    "change_pct": -0.36
   },
-  "updated": "2026-12-27 09:22",
+  "updated": "2026-12-28 09:37",
   "error": null
 }
