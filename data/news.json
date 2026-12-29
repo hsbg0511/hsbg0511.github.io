@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "신통찮은 연말랠리…\"상승동력 없다\" [이정훈의 코인 위클리뷰]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431164"
+      "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
+      "url": "https://n.news.naver.com/mnews/article/001/0016523185"
     },
     {
-      "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
-      "url": "https://n.news.naver.com/mnews/article/055/0001413344"
+      "title": "삼성D, 에브리사이트와 손잡고 내년 상반기 'AR 글라스' 시제품 공개",
+      "url": "https://n.news.naver.com/mnews/article/003/0014411376"
     },
     {
-      "title": "현대차그룹, 美 IIHS 안전 평가 3년 연속 최다 수상",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861325"
+      "title": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
+      "url": "https://n.news.naver.com/mnews/article/052/0002453248"
     },
     {
-      "title": "귀환 허니버터칩…청양트러플맛 한 달 새 200만봉 판매",
-      "url": "https://n.news.naver.com/mnews/article/119/0003171061"
+      "title": "류진 한경협 회장 \"아직 축배 들 때 아냐…'글로벌 표준국가'로 도약\"[신년사]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861982"
     },
     {
-      "title": "주민번호에 월급 내역까지 털렸다…투썸플레이스 임직원 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460567"
+      "title": "국민성장펀드, DPU 독자 개발 망고부스트에 200억 투자…해외창업기업 첫 지원",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861737"
     },
     {
-      "title": "GS25, 내년 '밀크티·웰니스 음료' 키운다",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861298"
+      "title": "무신사에 옷 사러 갔다가 CU서 '득템'…제주서 만난 뜻밖의 조합[리얼로그M]",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461181"
     },
     {
-      "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
-      "url": "https://n.news.naver.com/mnews/article/028/0002838658"
+      "title": "최태원 신년사 “2026년 수출성과, 기술과 사람에 다시 투자할 것”",
+      "url": "https://n.news.naver.com/mnews/article/028/0002839009"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002452397"
+      "title": "'가전은 LG'라더니 일냈다…북미·유럽서 쏟아진 '극찬'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370843"
     },
     {
-      "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001413401"
+      "title": "인천공항 제1터미널 전면 개선 나선다…정부, 5년간 16조4000억원 투입 공항개발 계획 확정",
+      "url": "https://n.news.naver.com/mnews/article/022/0004186565"
     },
     {
-      "title": "가맹점 늘리는 슈퍼, 신선식품 키우는 편의점…근거리 유통 전쟁",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431259"
+      "title": "뉴욕증시, 칩 통제법·쿠바 공습 속 하락 마감…나스닥 0.38%↓",
+      "url": "https://n.news.naver.com/mnews/article/003/0014411133"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5191.51,
-      "change": -54.92,
-      "change_pct": -1.05
+      "value": 5216.51,
+      "change": 77.42,
+      "change_pct": 1.51
     },
     "kosdaq": {
-      "value": 735.8,
-      "change": -1.43,
-      "change_pct": -0.19
+      "value": 751.39,
+      "change": 13.69,
+      "change_pct": 1.86
     },
     "nasdaq": {
-      "value": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63
+      "value": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38
     },
     "usdkrw": {
-      "value": 1335.32,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1335.08,
+      "change": 1.83,
+      "change_pct": 0.14
     }
   },
   "gold": {
-    "price_usd": 3633.7,
-    "price_krw": 4852152,
-    "change": -13.0,
-    "change_pct": -0.36
+    "price_usd": 3620.5,
+    "price_krw": 4833657,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-28 09:37",
+  "updated": "2026-12-29 12:28",
   "error": null
 }
