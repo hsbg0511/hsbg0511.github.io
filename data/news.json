@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016523185"
+      "title": "LH, 올해 직접시행 주택 6808가구 착공… 내년 2.3만가구로 확대",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461793"
     },
     {
-      "title": "삼성D, 에브리사이트와 손잡고 내년 상반기 'AR 글라스' 시제품 공개",
-      "url": "https://n.news.naver.com/mnews/article/003/0014411376"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/052/0002453688"
     },
     {
-      "title": "한은 \"정부에 '지방 이전 반대' 두 차례 의견 전달\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002453248"
+      "title": "가계대출 금리 7개월 연속 상승...주담대 하락 전환",
+      "url": "https://n.news.naver.com/mnews/article/052/0002453487"
     },
     {
-      "title": "류진 한경협 회장 \"아직 축배 들 때 아냐…'글로벌 표준국가'로 도약\"[신년사]",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861982"
+      "title": "청와대 “직장인 소득세 과표 상향…식대 비과세 25만 원으로 인상”",
+      "url": "https://n.news.naver.com/mnews/article/056/0012322125"
     },
     {
-      "title": "국민성장펀드, DPU 독자 개발 망고부스트에 200억 투자…해외창업기업 첫 지원",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861737"
+      "title": "롯데하이마트, 새해 첫 세일…인기 가전 대폭 할인",
+      "url": "https://n.news.naver.com/mnews/article/421/0009371509"
     },
     {
-      "title": "무신사에 옷 사러 갔다가 CU서 '득템'…제주서 만난 뜻밖의 조합[리얼로그M]",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461181"
+      "title": "“AI 시대 남성이 승자?”…늘어난 인력 1.6만명, 여성은 19명뿐",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432519"
     },
     {
-      "title": "최태원 신년사 “2026년 수출성과, 기술과 사람에 다시 투자할 것”",
-      "url": "https://n.news.naver.com/mnews/article/028/0002839009"
+      "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한",
+      "url": "https://n.news.naver.com/mnews/article/015/0005371243"
     },
     {
-      "title": "'가전은 LG'라더니 일냈다…북미·유럽서 쏟아진 '극찬'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370843"
+      "title": "한화에어로, LAH용 대전차 유도미사일 '천검' 첫 출하",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432607"
     },
     {
-      "title": "인천공항 제1터미널 전면 개선 나선다…정부, 5년간 16조4000억원 투입 공항개발 계획 확정",
-      "url": "https://n.news.naver.com/mnews/article/022/0004186565"
+      "title": "신한은행 성과급 '350%+α' 타결…노조 \"사실상 520% 수준\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009371001"
     },
     {
-      "title": "뉴욕증시, 칩 통제법·쿠바 공습 속 하락 마감…나스닥 0.38%↓",
-      "url": "https://n.news.naver.com/mnews/article/003/0014411133"
+      "title": "산은 노조, 정치후원 독려 논란에 \"직원들 자발적 참여…與野 안 가려\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014413322"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5216.51,
-      "change": 77.42,
-      "change_pct": 1.51
+      "value": 5155.05,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 751.39,
-      "change": 13.69,
-      "change_pct": 1.86
+      "value": 767.85,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61
     },
     "usdkrw": {
-      "value": 1335.08,
-      "change": 1.83,
-      "change_pct": 0.14
+      "value": 1336.48,
+      "change": -0.66,
+      "change_pct": -0.05
     }
   },
   "gold": {
-    "price_usd": 3620.5,
-    "price_krw": 4833657,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3562.2,
+    "price_krw": 4760808,
+    "change": -40.9,
+    "change_pct": -1.14
   },
-  "updated": "2026-12-29 12:28",
+  "updated": "2026-12-30 10:46",
   "error": null
 }
