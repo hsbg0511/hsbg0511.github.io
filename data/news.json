@@ -1,66 +1,66 @@
 {
   "news": [
     {
-      "title": "LH, 올해 직접시행 주택 6808가구 착공… 내년 2.3만가구로 확대",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461793"
+      "title": "달달함 두고 간 ‘커피믹스의 아버지’",
+      "url": "https://n.news.naver.com/mnews/article/081/0003713705"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002453688"
+      "title": "HS효성그룹, 연말 이웃사랑 성금 2억원 기탁",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862461"
     },
     {
-      "title": "가계대출 금리 7개월 연속 상승...주담대 하락 전환",
-      "url": "https://n.news.naver.com/mnews/article/052/0002453487"
+      "title": "네이버·두나무 끝내 합병 무산",
+      "url": "https://n.news.naver.com/mnews/article/009/0005784932"
     },
     {
-      "title": "청와대 “직장인 소득세 과표 상향…식대 비과세 25만 원으로 인상”",
-      "url": "https://n.news.naver.com/mnews/article/056/0012322125"
+      "title": "“계속 월세만 내면 내 집은 언제 마련해요”…서울 월세 비중 70% 넘어",
+      "url": "https://n.news.naver.com/mnews/article/009/0005785141"
     },
     {
-      "title": "롯데하이마트, 새해 첫 세일…인기 가전 대폭 할인",
-      "url": "https://n.news.naver.com/mnews/article/421/0009371509"
+      "title": "무신사, 일본 팝업에 23만명 방문… 내년 오프라인 사업 본격화",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214878"
     },
     {
-      "title": "“AI 시대 남성이 승자?”…늘어난 인력 1.6만명, 여성은 19명뿐",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432519"
+      "title": "LG전자, CES서 AI 통합 전장 ‘LG 온스파이어’ 공개…부품 넘어 플랫폼 승부수",
+      "url": "https://n.news.naver.com/mnews/article/009/0005785138"
     },
     {
-      "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한",
-      "url": "https://n.news.naver.com/mnews/article/015/0005371243"
+      "title": "새해 꼬깔콘·마가렛트 가격 오른다…롯데웰푸드, 평균 9% 인상",
+      "url": "https://n.news.naver.com/mnews/article/030/0003502594"
     },
     {
-      "title": "한화에어로, LAH용 대전차 유도미사일 '천검' 첫 출하",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432607"
+      "title": "이스타항공, 올해 736만명 태웠다…매출 1조원 육박 전망",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743771"
     },
     {
-      "title": "신한은행 성과급 '350%+α' 타결…노조 \"사실상 520% 수준\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009371001"
+      "title": "'YTN 최대주주' 변경 승인 취소에 유진그룹 반격…국가배상 청구 예고",
+      "url": "https://n.news.naver.com/mnews/article/008/0005462194"
     },
     {
-      "title": "산은 노조, 정치후원 독려 논란에 \"직원들 자발적 참여…與野 안 가려\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014413322"
+      "title": "[속보] 올해 소비자물가 2.7% 상승… 고유가 영향으로 3년 만에 최고",
+      "url": "https://n.news.naver.com/mnews/article/082/0001414272"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5155.05,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 767.85,
+      "value": 761.8,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24936.33,
-      "change": -154.3,
-      "change_pct": -0.61
+      "value": 24729.82,
+      "change": -206.51,
+      "change_pct": -0.83
     },
     "usdkrw": {
-      "value": 1336.48,
-      "change": -0.66,
-      "change_pct": -0.05
+      "value": 1331.43,
+      "change": 0.88,
+      "change_pct": 0.07
     }
   },
   "gold": {
@@ -69,6 +69,6 @@
     "change": -40.9,
     "change_pct": -1.14
   },
-  "updated": "2026-12-30 10:46",
+  "updated": "2026-12-31 10:30",
   "error": null
 }
